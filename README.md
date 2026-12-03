@@ -1,4 +1,4 @@
-# SPEED RUSH 16 — Web 版（試遊用）
+# 3 Mode Challenge — Web 版（試遊用）
 
 iPhone の Safari で開いて遊べる試遊ページです。
 
